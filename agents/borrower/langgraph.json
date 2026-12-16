@@ -1,0 +1,4 @@
+{
+  "dependencies": ["./requirements.txt"],
+  "graphs": {"borrower": "./graph.py:make_graph"}
+}

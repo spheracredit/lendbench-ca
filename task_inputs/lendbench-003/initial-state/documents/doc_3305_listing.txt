@@ -1,0 +1,188 @@
+WESTERN THAMES REAL ESTATE BOARD                            PUBLIC LISTING REPORT
+listings.westernthames.example                         Residential, freehold house
+==================================================================================
+LISTING, 41 THORNBURY CRESCENT, LONDON, ON N6G 4R7                Listing NR-26-1187
+
+LISTING SUMMARY
+  Listing number         NR-26-1187              Status            Active
+  List date              2026-10-22              Days on market    21
+  List price             $659,900
+  Type                   Detached two-storey house with a lower unit
+  Ownership              Freehold                Condominium fee   None
+  Style                  2-storey                Approx. age       31 to 50 years
+  Community              North London, Sherwood Forest area
+  Bedrooms               3 + 1                   Bathrooms         3 full, 1 half
+  Kitchens               2                       Basement          Finished, with
+                                                                   separate entrance
+  Garage                 Attached, single        Parking spaces    3 (1 garage,
+                                                                   2 driveway)
+  Possession             Flexible
+  Property tax, 2026     $5,880
+
+OVERVIEW
+  Tucked into a quiet crescent in one of north London's most settled
+  neighbourhoods, this well-kept two-storey home offers three bedrooms upstairs,
+  a bright main floor made for family life, and a finished lower level laid out
+  as a one-bedroom unit with its own side entrance. Mature trees, a fenced
+  backyard and a short walk to parks, schools and transit make it a home that
+  is easy to settle into.
+
+  The main floor opens from a tiled foyer to a living room with a large front
+  window and a separate dining room that seats eight. The kitchen was updated
+  with quartz counters, a tile backsplash and newer stainless appliances, and
+  its eating area walks out to a two-level deck overlooking the yard. A family
+  room with a gas fireplace, a two-piece powder room and a mudroom with laundry
+  and inside entry from the garage complete the level.
+
+  Upstairs, the primary bedroom has a walk-in closet and a three-piece ensuite
+  with a glass shower. Two more good-sized bedrooms share a four-piece main
+  bathroom. Hardwood runs through the main floor and upper hallway; the
+  bedrooms have newer laminate.
+
+  Lower unit: one bedroom, separate entrance, rented at $1,650 a month,
+  utilities included. The unit is reached by its own door at the side of the
+  house and has an open living area, a full kitchen, a bedroom with a large
+  window, a three-piece bathroom and its own stacked washer and dryer. The
+  tenant would like to stay.
+
+
+listings.westernthames.example/NR-26-1187         Printed 2026-11-12    Page 1 of 4
+WESTERN THAMES REAL ESTATE BOARD   41 Thornbury Crescent, London    NR-26-1187
+----------------------------------------------------------------------------------
+
+PROPERTY AND LOT
+  Civic address          41 Thornbury Crescent, London, ON N6G 4R7
+  Municipality           City of London                  County   Middlesex
+  Property description   Lot 87, Plan 33M-419, City of London
+  PIN                    08127-0563 (LT)
+  Roll number            3936 020 145 18700 0000
+  Lot frontage           12.19 m (40.00 ft)              Lot depth   33.53 m
+                                                                     (110.00 ft)
+  Lot shape              Rectangular                     Fronting on   South
+  Cross street           Thornbury Crescent and Sherwood Forest Drive
+  Year built             1989 (approx.)
+  Above-grade area       1,500 to 2,000 sq ft (seller's estimate)
+  Lower level area       500 to 700 sq ft (seller's estimate)
+
+BUILDING AND MECHANICAL
+  Exterior               Brick front, vinyl siding on the sides and rear
+  Foundation             Poured concrete
+  Roof                   Asphalt shingles, replaced in 2019
+  Windows                Vinyl, most replaced in 2017
+  Heating                Gas forced air, about $105 a month (seller's average)
+  Cooling                Central air
+  Fireplace              1, gas, family room
+  Electrical             Circuit breakers, 100 amp service
+  Water                  Municipal                       Sewer         Municipal
+  Laundry                Main floor mudroom (house); stacked washer and dryer
+                         in the lower unit
+  Rental items           None
+  Condominium fee        None
+
+PARKING AND EXTERIOR FEATURES
+  Garage                 Attached single garage with automatic opener and
+                         inside entry to the mudroom
+  Driveway               Private, paved, two cars side by side
+  Yard                   Fully fenced, mature maple and spruce, garden shed
+  Deck                   Two-level pressure-treated deck off the kitchen
+  Walkways               Interlocking stone path to the side entrance
+
+LOWER UNIT
+  Layout                 One bedroom, open living and kitchen, three-piece
+                         bathroom, stacked washer and dryer
+  Entrance               Separate entrance at the side of the house
+  Occupancy              Tenanted
+  Rent                   $1,650 a month, utilities included
+  Showings               24 hours' notice to the tenant, please
+
+
+listings.westernthames.example/NR-26-1187         Printed 2026-11-12    Page 2 of 4
+WESTERN THAMES REAL ESTATE BOARD   41 Thornbury Crescent, London    NR-26-1187
+----------------------------------------------------------------------------------
+
+ROOMS (dimensions in metres, approximate)
+  Level     Room                Dimensions      Features
+  Main      Foyer               2.44 x 1.83     Ceramic tile, double closet
+  Main      Living room         4.88 x 3.66     Hardwood, large front window
+  Main      Dining room         3.66 x 3.05     Hardwood, open to living room
+  Main      Kitchen             3.96 x 3.05     Quartz counters, stainless
+                                                appliances, tile backsplash
+  Main      Eating area         2.74 x 2.44     Sliding door to deck
+  Main      Family room         4.57 x 3.66     Gas fireplace, hardwood
+  Main      Powder room         1.52 x 1.22     Two-piece
+  Main      Mudroom / laundry   2.44 x 1.83     Ceramic tile, garage entry
+  Second    Primary bedroom     4.57 x 3.66     Walk-in closet, laminate
+  Second    Ensuite             2.44 x 1.52     Three-piece, glass shower
+  Second    Bedroom             3.66 x 3.05     Double closet, laminate
+  Second    Bedroom             3.35 x 3.05     Closet, laminate
+  Second    Bathroom            2.74 x 1.52     Four-piece, tub and shower
+  Lower     Entry landing       1.83 x 1.22     Side door, stairs down
+  Lower     Living area         4.27 x 3.66     Vinyl plank, pot lights
+  Lower     Kitchen             3.05 x 2.74     Vinyl plank, full-size fridge
+                                                and stove
+  Lower     Bedroom             3.66 x 3.05     Large window, closet
+  Lower     Bathroom            2.13 x 1.52     Three-piece, shower stall
+  Lower     Utility / storage   3.05 x 2.44     Furnace, water heater, panel
+
+  Bedrooms above grade 3, below grade 1. Bathrooms: main floor 1 half, second
+  floor 2 full, lower level 1 full.
+
+INCLUSIONS AND EXCLUSIONS
+  Included               House: fridge, stove, dishwasher, built-in
+                         microwave, washer, dryer, garage door opener and
+                         remotes, all window coverings and blinds, garden shed.
+                         Lower unit: fridge, stove, stacked washer and dryer.
+  Excluded               The tenant's furniture and belongings in the lower
+                         unit.
+
+NEIGHBOURHOOD (approximate distances)
+  Elementary school      0.6 km              Secondary school     1.4 km
+  Neighbourhood park     0.3 km              Trail system         0.5 km
+  Grocery and shopping   1.1 km              Bus stop             0.2 km
+  Hospital               3.5 km              University campus    3.0 km
+  Highway access         9.0 km
+
+
+listings.westernthames.example/NR-26-1187         Printed 2026-11-12    Page 3 of 4
+WESTERN THAMES REAL ESTATE BOARD   41 Thornbury Crescent, London    NR-26-1187
+----------------------------------------------------------------------------------
+
+NEIGHBOURHOOD NOTES
+  Sherwood Forest is a family neighbourhood of crescents and courts built
+  mostly in the 1980s, close to the north end's shopping, the university and
+  the river trail. Bus routes on the main roads connect to downtown and the
+  university. Snow clearing and garbage and recycling collection are by the
+  city.
+
+LISTING BROKERAGE
+  Brokerage              Northgate Realty Ltd., Brokerage
+                         1450 Hyde Park Road, Suite 200, London, ON N6H 5L8
+                         Office 519-555-0241     www.northgaterealty.example
+  Listing agent          Helena Marchetti, Sales Representative
+                         h.marchetti@northgaterealty.example
+
+SHOWING INSTRUCTIONS
+  Book through the listing brokerage. Main house shown with 2 hours' notice;
+  lower unit shown with 24 hours' notice to the tenant. Please remove shoes and
+  lock all doors when you leave.
+
+ABOUT THIS REPORT
+  This report shows the listing as the listing brokerage entered it. The board
+  does not visit properties and does not check what brokerages enter.
+  Measurements, areas, ages, taxes and costs are approximate, are as supplied
+  by the seller or the brokerage, and may be out of date. Anyone relying on
+  them should confirm them independently. Photos and floor plans that appear
+  with the online listing are not reproduced in this printout.
+
+  The listing is offered for the personal, non-commercial use of consumers
+  looking to buy, sell or lease real estate. Copying, republishing or
+  collecting the information in bulk, by any means, is not allowed without the
+  board's written consent.
+
+  Western Thames Real Estate Board, 300 Dundas Street, Suite 410, London, ON
+  N6B 1T6. Member and public enquiries 1-800-555-0274.
+
+                              END OF REPORT
+
+
+listings.westernthames.example/NR-26-1187         Printed 2026-11-12    Page 4 of 4

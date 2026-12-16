@@ -1,0 +1,11 @@
+deepagents==0.7.23
+deepagents-acp==0.1.0
+agent-client-protocol==1.1.0
+langchain==1.4.3
+langchain-core==1.8.5
+langgraph==1.2.14
+langchain-google-genai==4.5.3
+google-genai==3.6.1
+langchain-mcp-adapters==0.3.2
+mcp==1.30.0
+langsmith==0.16.9

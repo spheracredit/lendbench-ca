@@ -1,0 +1,4 @@
+{
+  "dependencies": ["./requirements.txt"],
+  "graphs": {"lender_employee": "./acp_server.py:build_employee"}
+}

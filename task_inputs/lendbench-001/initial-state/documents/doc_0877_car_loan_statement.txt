@@ -1,0 +1,135 @@
+NORTHWAY AUTO FINANCE                                             LOAN STATEMENT
+Northway Auto Finance Inc.
+PO Box 4410, Station Main, Barrie, ON L4M 0E2
+Customer care 1-800-555-0163                         www.northwayauto.example
+==================================================================================
+
+TOMÁS HERRERA                         Statement date     2026-10-31
+2207 LARKSPUR LANE                    Period             2026-10-01 to 2026-10-31
+SUDBURY ON  P3E 4N1                   Account number     XXXXXX4826
+
+LOAN STATEMENT, October 2026
+
+YOUR NEXT PAYMENT
+  Payment                                    $598.00 a month
+  Next payment due date                      2026-11-26
+  Amount past due                            $0.00
+  Payment method                             Pre-authorized debit from your
+                                             bank account ending 0912
+
+  Your payment will be withdrawn from your bank account on the due date. You
+  do not need to send anything.
+
+ACCOUNT SUMMARY
+  Balance on 2026-10-01                                           $21,762.17
+  Payments received                                                -$598.00
+  Interest charged                                                 +$135.83
+  Balance on 2026-10-31                                           $21,300.00
+
+LOAN DETAILS
+  Borrower                Tomás Herrera
+  Co-borrower             None
+  Vehicle                 2023 Toyota RAV4 XLE AWD, 4-door utility
+  VIN                     XXXXXXXXXXX264318
+  Contract date           2023-03-25
+  Contract rate           7.49% a year, fixed
+  Term                    84 months
+  Payment                 $598.00 a month, due on the 26th of each month
+  Maturity date           2030-03-26
+
+TRANSACTIONS THIS PERIOD
+  Date          Description                               Amount         Balance
+  2026-10-01    Balance forward                                       $21,762.17
+  2026-10-26    Payment received, pre-authorized debit  -$598.00      $21,164.17
+  2026-10-31    Interest charged at 7.49%               +$135.83      $21,300.00
+                Balance on 2026-10-31                                 $21,300.00
+
+Thank you for your payment. To see your payment history, view past statements
+or update your details, sign in to My Northway at www.northwayauto.example.
+
+- - - - - - - - - - - - - - - - - cut here - - - - - - - - - - - - - - - - - - - -
+
+PAYMENT SLIP        Use only if you pay by cheque. If you pay by pre-authorized
+                    debit, keep this part for your records.
+
+  Account number      XXXXXX4826            Payment due date     2026-11-26
+  Borrower            Tomás Herrera         Payment              $598.00
+
+  Make your cheque payable to Northway Auto Finance Inc. and write your
+  account number on it. Mail it to Northway Auto Finance Inc., Payment
+  Processing, PO Box 4425, Station Main, Barrie, ON L4M 0E3, in time to
+  reach us by the due date.
+
+                                                                     Page 1 of 2
+NORTHWAY AUTO FINANCE     Account XXXXXX4826     Statement date 2026-10-31
+----------------------------------------------------------------------------------
+
+IMPORTANT INFORMATION ABOUT YOUR LOAN
+
+HOW INTEREST IS CHARGED
+  Interest is calculated monthly, not in advance, at one twelfth of your
+  contract rate on the balance at the start of each statement period. It is
+  added to your balance on the last day of the period and appears on your
+  statement as Interest charged. Your contract rate is fixed for the term
+  of your loan.
+
+HOW TO PAY
+  Pre-authorized debit. Your payment is withdrawn from your bank account on
+  each due date. If a due date falls on a weekend or a holiday, the
+  withdrawal is made on the next business day.
+
+  Online or telephone banking. Add Northway Auto Finance as a payee at your
+  bank and use your 10-digit account number as the reference. Allow three
+  business days for your payment to reach us.
+
+  Cheque. Mail your cheque with the payment slip on page 1. Please do not
+  send cash.
+
+CHANGING YOUR PAYMENT DETAILS
+  To change the bank account your payments come from, or your due date,
+  call customer care at least 10 business days before your next due date.
+  A change of due date takes effect only once we confirm it in writing.
+
+PAYING MORE THAN YOUR PAYMENT
+  You may pay all or part of your balance at any time without a prepayment
+  charge. An extra payment reduces your balance; your monthly payment stays
+  the same, so the loan ends sooner.
+
+INSURING YOUR VEHICLE
+  Your contract requires you to keep the vehicle insured for collision and
+  comprehensive loss, with Northway Auto Finance Inc. named as loss payee,
+  until the loan is repaid. Send us proof of insurance each time your
+  policy renews or changes.
+
+CREDIT REPORTING
+  We report the status of your account to credit bureaus every month. A
+  missed or late payment may be recorded in your credit history.
+
+KEEPING YOUR DETAILS UP TO DATE
+  Tell us right away if you change your address, telephone number or email,
+  or if the vehicle is sold, written off or moved outside Canada.
+
+CHECKING YOUR STATEMENT
+  Please review this statement when you receive it. If you think it shows
+  an error, contact us within 30 days of the statement date.
+
+PRIVACY
+  We collect, use and share your personal information only as described in
+  our privacy policy, which you agreed to when you signed your contract. A
+  copy is available at www.northwayauto.example/privacy or by calling us.
+
+QUESTIONS OR CONCERNS
+  Customer care        1-800-555-0163
+                       Monday to Friday 8:00 to 20:00 ET, Saturday 9:00 to
+                       17:00 ET
+  Written enquiries    Northway Auto Finance Inc., Customer Care,
+                       PO Box 4410, Station Main, Barrie, ON L4M 0E2
+  Complaints           If customer care cannot resolve your concern, write
+                       to our Complaints Office at the same address or call
+                       1-800-555-0164. We will acknowledge your complaint
+                       and reply in writing.
+
+Northway Auto Finance Inc. is a consumer lender. The vehicle described on
+page 1 is security for this loan under your conditional sales contract.
+
+                                                                     Page 2 of 2

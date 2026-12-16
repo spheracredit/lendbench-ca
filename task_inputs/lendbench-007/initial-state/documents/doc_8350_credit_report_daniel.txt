@@ -1,0 +1,210 @@
+NORTHSTAR CREDIT BUREAU                                            CONSUMER CREDIT REPORT
+Northstar Credit Bureau Inc.
+40 Tannery Wharf Road, Suite 1100, Toronto, ON M5A 0R9
+Subscriber services 1-800-555-0188                        www.northstarcredit.example
+========================================================================================
+
+CREDIT BUREAU REPORT, pulled by Kappa Lending on 2026-11-24 with the applicant's consent
+
+REQUEST
+  Report number          NCB-261124-60417
+  Date pulled            2026-11-24                    Time pulled       10:12 ET
+  Score model            Northstar Risk Score 4, scores run from 300 to 900
+
+SUBSCRIBER
+  Subscriber name        Kappa Lending Inc.
+  Subscriber number      705FM00412
+  Operator               KL-UW04, residential credit
+  Purpose of inquiry     Home equity line of credit, joint application
+  Consent                Declared by the subscriber before the inquiry was made
+
+SUBJECT AS ENTERED BY THE SUBSCRIBER
+  Name                   MERCER, DANIEL
+  Date of birth          1984-02-17
+  Address                48 TAMARACK TRAIL, BARRIE, ON L4N 7X3
+  Telephone              705-555-0163
+  SIN                    XXX XXX 482
+
+FILE MATCH
+  One file was found, and the name, date of birth, address and SIN entered agree with
+  it. No second file that could belong to the subject was found.
+
+Amounts are in Canadian dollars; dates are year, month, day. Codes are in Part 4.
+
+========================================================================================
+PART 1    IDENTIFICATION, ALERTS AND SCORE
+========================================================================================
+
+IDENTIFICATION
+  Name on file           MERCER, DANIEL
+  Other names            None reported
+  Date of birth          1984-02-17
+  SIN                    XXX XXX 482
+  File opened            2005-08-22                    Last activity     2026-11-24
+  Telephone              705-555-0163, cellular
+  Current address        48 TAMARACK TRAIL, BARRIE, ON L4N 7X3
+                         First reported 2024-11-06
+  Previous address       22 FERNBROOK COURT, BARRIE, ON L4M 5P9
+                         First reported 2017-08-14, last reported 2024-10-09
+
+
+Confidential. For the use of the named subscriber only.                      Page 1 of 4
+NORTHSTAR CREDIT BUREAU    Report NCB-261124-60417    MERCER, DANIEL    Pulled 2026-11-24
+----------------------------------------------------------------------------------------
+  Employment             KEMPENFELT AEROSTRUCTURES INC., BARRIE, ON
+                         Occupation      Quality Engineer
+                         Source          Entered by the subscriber with this inquiry
+  Previous employment    SIMCOE PRECISION MACHINING INC., BARRIE, ON
+                         Occupation      Quality Technician
+                         Since           2014
+                         Source          Stated by the subject on a credit
+                                         application
+
+ALERTS AND FLAGS
+  Fraud alert            None on file          Identity alert         None on file
+  Security freeze        None on file          Deceased indicator     Not set
+  Address, telephone and SIN checks: each value entered agrees with the file.
+
+SCORE
+  Northstar Risk Score 4                    761                     Range 300 to 900
+
+  Reason codes. The parts of the file that held the score down the most, in order:
+    N07   Balances on revolving accounts are high compared with their limits
+    N09   Amount owing on revolving accounts
+    N05   Number of accounts carrying a balance
+
+  The score sums up the file as it stood when pulled. It is not a credit decision and
+  takes no account of anything that is not on the file.
+
+========================================================================================
+PART 2    SUMMARY, PUBLIC RECORDS, COLLECTIONS AND TRADES
+========================================================================================
+
+SUMMARY OF THE FILE
+  Trades on file              4            Public records                0
+  Open trades                 4            Collections                   0
+  Closed trades               0            Inquiries, last three years   1
+  Revolving trades            2            Inquiries, last 90 days       1
+  Installment trades          1            Trades now past due           0
+  Mortgage trades             1            Trades past due, 36 months    0
+  Joint trades                1
+  Oldest trade opened         2005-08-22
+  Newest trade opened         2024-10-25
+  Late payments, ever         None reported on any trade
+
+PUBLIC RECORDS   None on file: no bankruptcy, consumer proposal, judgment or garnishment
+COLLECTIONS      None on file
+
+
+Confidential. For the use of the named subscriber only.                      Page 2 of 4
+NORTHSTAR CREDIT BUREAU    Report NCB-261124-60417    MERCER, DANIEL    Pulled 2026-11-24
+----------------------------------------------------------------------------------------
+TRADES                                                                4 trades on file
+
+TRADE 1  KAPPA LENDING INC.                      Subscriber 705FM00412         Rating M1
+  Account type          Mortgage, residential           Association        J, joint
+  Account number        XXXXXX6614                      Kind of business   FM, mortgage
+  Joint with            MERCER, AISHA
+  Date opened           2024-10-25                      Date last reported 2026-11-06
+  Date of last payment  2026-11-01                      Past due           $0
+  Balance               $524,143
+  Terms                 Payment $3,137 a month
+  Status                Open, paid as agreed
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2026    1    1    1    1    1    1    1    1    1    1    1    .
+      2025    1    1    1    1    1    1    1    1    1    1    1    1
+      2024    .    .    .    .    .    .    .    .    .    1    1    1
+
+TRADE 2  BARRIE AUTO FINANCE                     Subscriber 705FA02917         Rating I1
+  Account type          Installment, car loan           Association        I, individual
+  Account number        XXXXXX2051                      Kind of business   FA, auto finance
+  Date opened           2023-05-12                      Date last reported 2026-11-16
+  Date of last payment  2026-11-12                      Past due           $0
+  Balance               $17,940
+  Terms                 Payment $486 a month
+  Collateral            Motor vehicle
+  Status                Open, paid as agreed
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2026    1    1    1    1    1    1    1    1    1    1    1    .
+      2025    1    1    1    1    1    1    1    1    1    1    1    1
+      2024    1    1    1    1    1    1    1    1    1    1    1    1
+      2023    .    .    .    .    .    .    .    .    .    .    .    1
+
+TRADE 3  GEORGIAN CREDIT UNION                   Subscriber 705CU01185         Rating R1
+  Account type          Revolving, line of credit       Association        I, individual
+  Account number        XXXXXXX0398                     Kind of business   CU, credit union
+  Date opened           2018-03-07                      Date last reported 2026-11-10
+  Date of last payment  2026-11-03                      Past due           $0
+  Credit limit          $15,000
+  Balance               $4,800
+  Terms                 Minimum payment $96 a month
+  Collateral            None, unsecured
+  Status                Open, paid as agreed
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2026    1    1    1    1    1    1    1    1    1    1    1    .
+      2025    1    1    1    1    1    1    1    1    1    1    1    1
+      2024    1    1    1    1    1    1    1    1    1    1    1    1
+      2023    .    .    .    .    .    .    .    .    .    .    .    1
+
+
+Confidential. For the use of the named subscriber only.                      Page 3 of 4
+NORTHSTAR CREDIT BUREAU    Report NCB-261124-60417    MERCER, DANIEL    Pulled 2026-11-24
+----------------------------------------------------------------------------------------
+TRADE 4  LAKESHORE BANK                          Subscriber 705BB00736         Rating R1
+  Account type          Revolving, Mastercard           Association        I, individual
+  Account number        XXXX XXXX XXXX 3326             Kind of business   BB, bank
+  Date opened           2005-08-22                      Date last reported 2026-11-19
+  Date of last payment  2026-11-04                      Past due           $0
+  Credit limit          $7,500
+  Balance               $650
+  Terms                 Minimum payment $25 a month
+  Status                Open, paid as agreed
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2026    1    1    1    1    1    1    1    1    1    1    1    .
+      2025    1    1    1    1    1    1    1    1    1    1    1    1
+      2024    1    1    1    1    1    1    1    1    1    1    1    1
+      2023    .    .    .    .    .    .    .    .    .    .    .    1
+
+========================================================================================
+PART 3    INQUIRIES, CONSUMER STATEMENT AND MESSAGES
+========================================================================================
+
+INQUIRIES                                       Shown to subscribers for three years
+  Date          Subscriber                                Purpose
+  2026-11-24    KAPPA LENDING INC.                        Home equity line of credit
+
+CONSUMER STATEMENT    None on file.
+MESSAGES              None. No dispute is open and no item is under investigation.
+
+========================================================================================
+PART 4    CODES AND NOTICES
+========================================================================================
+
+RATING   A letter for the kind of account, and a digit for how it was being paid on
+         the date last reported. The same digits fill the payment history grid.
+    R  Revolving       I  Installment       O  Open, paid in full monthly    M  Mortgage
+    0  Too new to rate                        1  Paid as agreed, within 30 days
+    2  30 to 59 days late                     3  60 to 89 days late
+    4  90 to 119 days late                    5  120 days late or more
+    7  Paid under a consolidation order or debt management plan
+    8  Repossession                           9  Bad debt, written off or collection
+    .  No rating: account not open, or nothing reported for the month
+ASSOCIATION   I  Individual    J  Joint, each holder owes the whole balance
+              A  Authorized user    S  Co-signer or guarantor    T  Ended
+KIND OF BUSINESS   BB Bank   CU Credit union   FA Auto finance   FM Mortgage lender
+
+The grid covers the 36 months ending with the month of the date last reported. Balances
+and ratings are as at the date last reported and may have changed since. Inquiries stay
+on the file for three years; trades and collections for six years from last activity.
+
+This report is for the named subscriber and the purpose it declared only. The subject
+may obtain a free copy of the file and dispute any item: Northstar Consumer Relations,
+PO Box 2290, Station A, Toronto, ON M5W 1H1, 1-800-555-0190.
+
+                                     END OF REPORT
+
+Confidential. For the use of the named subscriber only.                      Page 4 of 4

@@ -1,0 +1,5 @@
+langchain==1.4.3
+langchain-core==1.8.5
+langgraph==1.2.14
+langchain-google-genai==4.5.3
+google-genai==3.6.1

@@ -1,0 +1,286 @@
+NORTHSTAR CREDIT BUREAU                                            CONSUMER CREDIT REPORT
+Northstar Credit Bureau Inc.
+40 Tannery Wharf Road, Suite 1100, Toronto, ON M5A 0R9
+Subscriber services 1-800-555-0188                        www.northstarcredit.example
+========================================================================================
+
+CREDIT BUREAU REPORT, pulled by Kappa Lending on 2026-12-01 with the applicant's consent
+
+REQUEST
+  Report number          NCB-261201-51874
+  Date pulled            2026-12-01                    Time pulled       09:42 ET
+  Request type           Individual inquiry, one subject, full file with score
+  Score model            Northstar Risk Score 4, scores run from 300 to 900
+  Output                 Print image, English, 5 pages
+
+SUBSCRIBER
+  Subscriber name        Kappa Lending Inc.
+  Subscriber number      705FM00412
+  Operator               KL-UW04, residential credit
+  Purpose of inquiry     Mortgage, joint application
+  Consent                The subscriber has confirmed to Northstar that the subject
+                         consented to this inquiry before it was made.
+
+SUBJECT AS ENTERED BY THE SUBSCRIBER
+  Name                   GAGNON, MATHIEU
+  Date of birth          1991-03-14
+  Address                APARTMENT 304, 1150 BAYFIELD STREET, BARRIE, ON L4M 4T5
+  Telephone              705-555-0178
+  SIN                    XXX XXX 308
+
+FILE MATCH
+  One file matched. The name, date of birth, address and SIN entered agree with
+  it, and no second file that might belong to the subject was found.
+
+WHAT THIS REPORT CONTAINS
+  Part 1   Identification, alerts and score ...................... pages 1 to 2
+  Part 2   Summary, public records, collections and trades ....... pages 2 to 4
+  Part 3   Inquiries, consumer statement and messages ............ page 4
+  Part 4   Codes, definitions and notices ........................ pages 4 to 5
+
+Amounts are in Canadian dollars and dates are written year, month, day. Part 4
+explains the codes.
+
+========================================================================================
+PART 1    IDENTIFICATION, ALERTS AND SCORE
+========================================================================================
+
+IDENTIFICATION
+  Name on file           GAGNON, MATHIEU
+  Other names            None reported
+  Date of birth          1991-03-14
+  SIN                    XXX XXX 308
+  File opened            2012-08-17                    Last activity     2026-12-01
+
+
+Confidential. For the use of the named subscriber only.                      Page 1 of 5
+NORTHSTAR CREDIT BUREAU         Report NCB-261201-51874          Pulled 2026-12-01
+Subscriber: Kappa Lending Inc. (705FM00412)                    Subject: GAGNON, MATHIEU
+----------------------------------------------------------------------------------------
+PART 1    IDENTIFICATION, ALERTS AND SCORE                                   (continued)
+
+  Telephone              705-555-0178, cellular
+  Current address        APARTMENT 304, 1150 BAYFIELD STREET, BARRIE, ON L4M 4T5
+                         Resident since 2021, first reported 2021-08-23
+  Previous address       UNIT 12, 41 COPPERFIELD WAY, BARRIE, ON L4N 7R3
+                         First reported 2017-02-06, last reported 2021-07-12
+  Earlier address        112 CEDARHURST ROAD, ORILLIA, ON L3V 4P6
+                         First reported 2012-08-17, last reported 2016-12-19
+  Employment             KEMPENFELT MOTORS LTD., BARRIE, ON
+                         Occupation      Sales consultant
+                         Since           2019
+                         Source          Stated on a credit application
+
+ALERTS AND FLAGS
+  Fraud alert            None on file
+  Identity alert         None on file
+  Security freeze        None on file
+  Address check          The address entered is the current address on file
+  SIN check              The SIN entered agrees with the file
+
+SCORE
+  Northstar Risk Score 4                    731                     Range 300 to 900
+
+  Reason codes. The parts of the file that held the score down the most, in order:
+    N07   Balance on revolving accounts is high compared with their limits
+    N40   No mortgage account reported on the file
+    N15   No open installment account reported on the file
+    N26   Few trades on the file
+
+  The score sums up the file as it stood when it was pulled: the higher the
+  score, the lower the chance of a serious delinquency in the next two years.
+  It is not a decision on credit and takes no account of income, savings, the
+  property or anything else that is not on the file.
+
+========================================================================================
+PART 2    SUMMARY, PUBLIC RECORDS, COLLECTIONS AND TRADES
+========================================================================================
+
+SUMMARY OF THE FILE
+  Trades on file              2            Public records                0
+  Open trades                 1            Collections                   0
+  Closed trades               1            Inquiries, last three years   1
+  Revolving trades            1            Inquiries, last 90 days       1
+  Installment trades          1            Trades now past due           0
+  Mortgage trades             0            Trades past due, 36 months    0
+  Oldest trade opened         2012-08-17
+  Newest trade opened         2021-05-14
+  Late payments, ever         None reported on any trade
+
+PUBLIC RECORDS
+  None on file. No bankruptcy, consumer proposal, judgment, garnishment or other
+  court record is reported for this subject.
+
+COLLECTIONS
+  None on file. No account placed with a collection agency is reported for this
+  subject.
+
+
+Confidential. For the use of the named subscriber only.                      Page 2 of 5
+NORTHSTAR CREDIT BUREAU         Report NCB-261201-51874          Pulled 2026-12-01
+Subscriber: Kappa Lending Inc. (705FM00412)                    Subject: GAGNON, MATHIEU
+----------------------------------------------------------------------------------------
+PART 2    SUMMARY, PUBLIC RECORDS, COLLECTIONS AND TRADES                    (continued)
+
+TRADES                                                                2 trades on file
+
+TRADE 1  NORTHSHORE BANK                         Subscriber 705BB02217         Rating R1
+  Account type          Revolving, Visa card             Association        I, individual
+  Account number        XXXX XXXX XXXX 5521              Kind of business   BB, bank
+  Date opened           2012-08-17                       Date last reported 2026-11-21
+  Date of last payment  2026-11-10                       Past due           $0
+  Credit limit          $8,000
+  Balance               $4,150
+  Terms                 Minimum payment $125 a month
+  Collateral            None, unsecured
+  Status                Open, paid as agreed
+  Remarks               None
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+  Payment history, one rating for each month
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2026    1    1    1    1    1    1    1    1    1    1    1    .
+      2025    1    1    1    1    1    1    1    1    1    1    1    1
+      2024    1    1    1    1    1    1    1    1    1    1    1    1
+      2023    .    .    .    .    .    .    .    .    .    .    .    1
+
+TRADE 2  BARRIE AUTO CREDIT                      Subscriber 705FA01543         Rating I1
+  Account type          Installment loan                 Association        I, individual
+  Account number        XXXXXX9182                       Kind of business   FA, finance
+  Date opened           2021-05-14                       Date last reported 2025-05-31
+  Date of last payment  2025-05-14                       Past due           $0
+  Date closed           2025-05-14
+  Credit limit          Not applicable
+  High credit           $16,800, the original amount lent
+  Balance               $0
+  Terms                 Monthly, 48 months
+  Status                Closed, paid in full
+  Remarks               Paid in full, account closed by the creditor
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+  Payment history, one rating for each month
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2025    1    1    1    1    1    .    .    .    .    .    .    .
+      2024    1    1    1    1    1    1    1    1    1    1    1    1
+      2023    1    1    1    1    1    1    1    1    1    1    1    1
+      2022    .    .    .    .    .    1    1    1    1    1    1    1
+
+
+Confidential. For the use of the named subscriber only.                      Page 3 of 5
+NORTHSTAR CREDIT BUREAU         Report NCB-261201-51874          Pulled 2026-12-01
+Subscriber: Kappa Lending Inc. (705FM00412)                    Subject: GAGNON, MATHIEU
+----------------------------------------------------------------------------------------
+PART 2    SUMMARY, PUBLIC RECORDS, COLLECTIONS AND TRADES                    (continued)
+
+TRADES AT A GLANCE
+  No.  Creditor                Type              Opened       Limit     Balance   Rating
+  1    NORTHSHORE BANK         R, Visa card      2012-08-17   $8,000    $4,150    R1
+  2    BARRIE AUTO CREDIT      I, loan           2021-05-14   n/a       $0        I1
+
+  n/a  not applicable
+
+  Trade 1 is reported open and paid as agreed; trade 2 is reported closed on
+  2025-05-14, paid in full. These are the only trades on the subject's file.
+
+END OF PART 2
+
+========================================================================================
+PART 3    INQUIRIES, CONSUMER STATEMENT AND MESSAGES
+========================================================================================
+
+INQUIRIES                                       Shown to subscribers for three years
+  Date          Subscriber                                Purpose
+  2026-12-01    KAPPA LENDING INC.                        Mortgage
+
+  Never shown to subscribers and left out of the score: account reviews by
+  existing creditors, promotional screening and the subject's own requests.
+
+CONSUMER STATEMENT
+  None on file. The subject has not added a statement to this file.
+
+MESSAGES
+  None. No dispute is open and no item is under investigation. No item has been
+  changed at the subject's request in the last twelve months.
+
+END OF PART 3
+
+========================================================================================
+PART 4    CODES, DEFINITIONS AND NOTICES
+========================================================================================
+
+RATING
+Each trade carries a rating made of a letter and a digit. The letter shows how
+the account is set up; the digit shows how it was being paid on the date last
+reported. A collection is shown with the digit alone.
+
+  The letter
+    R    Revolving: a card or line of credit with a limit; the payment due
+         rises and falls with the balance
+    I    Installment: the same payment each period over a set term, such as a
+         personal loan, a student loan or a lease
+    O    Open: the whole balance falls due every month
+    M    Mortgage
+
+  The digit (the same digits fill the payment history grid)
+    0    Too new to rate, or approved and not yet used
+    1    Paid within 30 days of the due date, or not more than one payment due
+    2    Paid 30 to 59 days late, or two payments due
+    3    Paid 60 to 89 days late, or three payments due
+    4    Paid 90 to 119 days late, or four payments due
+    5    Paid 120 days late or more, but not yet rated 9
+    7    Paid through a consolidation order, debt management plan or the like
+
+
+Confidential. For the use of the named subscriber only.                      Page 4 of 5
+NORTHSTAR CREDIT BUREAU         Report NCB-261201-51874          Pulled 2026-12-01
+Subscriber: Kappa Lending Inc. (705FM00412)                    Subject: GAGNON, MATHIEU
+----------------------------------------------------------------------------------------
+PART 4    CODES, DEFINITIONS AND NOTICES                                     (continued)
+
+    8    Repossession, voluntary or not
+    9    Bad debt, written off or placed for collection, or the consumer moved
+         and left no forwarding address
+    .    No rating: the account was not open that month, or nothing was reported
+
+ASSOCIATION
+    I    Individual: the subject alone owes the account
+    J    Joint: the subject and another person each owe the whole balance
+    A    Authorized user: the subject may use the account but does not owe it
+    S    Co-signer or guarantor: the subject owes it only if the borrower does not
+
+KIND OF BUSINESS
+    BB   Bank                               FM   Mortgage lender
+    BC   Card issuer other than a bank      FP   Personal finance company
+    CU   Credit union or caisse populaire   GS   Student lending
+    FA   Automobile finance                 RD   Retail store
+    FF   Sales financing company            TC   Trust company
+    YC   Collection agency                  UT   Utility or telecommunications
+
+READING A TRADE
+  Balance, past due, status and rating are as at the date last reported, the
+  creditor's latest update to Northstar, and may have changed since. Credit
+  limit applies to revolving accounts only; high credit is the amount first
+  lent on an installment account. Trades on file counts every trade, open or
+  closed. The grid covers the 36 months ending with the month last reported.
+
+HOW LONG ITEMS STAY ON THE FILE
+  An inquiry stays for three years. A trade, open or closed, stays for six years
+  from its last activity, and a collection or court record for six years.
+
+USE OF THIS REPORT AND THE SUBJECT'S RIGHTS
+  This report is released to the subscriber named on page 1 for the purpose it
+  declared and no other; the subscriber must keep it secure, not pass it on, and
+  destroy it securely when done with it. The file holds what creditors,
+  collection agencies and public records send to Northstar, which does not
+  check each item with its source or promise that a file is complete or free of
+  error. The subject may get a free copy of their file at any time, dispute any
+  item they believe is wrong, and add a short statement to explain an item. A
+  subscriber that refuses credit because of this report must tell the subject
+  so and, on request, give them Northstar's name and address.
+
+NORTHSTAR CONSUMER RELATIONS
+  PO Box 2290, Station A, Toronto, ON M5W 1H1
+  1-800-555-0190, Monday to Friday, 8:00 to 20:00 ET
+  www.northstarcredit.example/consumers
+
+                                     END OF REPORT
+
+Confidential. For the use of the named subscriber only.                      Page 5 of 5

@@ -1,0 +1,208 @@
+ClearLine Tax Professional 2025                                            Return summary
+Marc Tremblay                     SIN XXX XXX 518                           Tax year 2025
+=========================================================================================
+
+T1 GENERAL INCOME TAX AND BENEFIT RETURN 2025, SUMMARY, MARC TREMBLAY
+
+RETURN INFORMATION
+  Taxpayer                     Marc Tremblay
+                               1203-77 Wharncliffe Road South
+                               London, ON N6J 2K2
+  Return type                  T1 General, individual resident in Ontario, with
+                               self-employment income
+  Prepared by                  Thamesview Tax & Bookkeeping
+                               204-1140 Wellington Road, London, ON N6E 1M3
+                               Telephone 519-555-0384
+  Preparer                     Anita Kowalczyk
+  Prepared for a fee           Yes
+  EFILE number                 N7731
+  Form T183 signed             2026-05-08
+  Transmitted by EFILE         2026-05-11
+  Transmission status          Accepted by the Canada Revenue Agency
+  Confirmation number          3PW8T-K4D7N-Q52HV
+
+KEY AMOUNTS                                                            Line        Amount
+-----------------------------------------------------------------------------------------
+  Gross business income                                               13499      $198,300
+  Net business income                                                 13500       $61,000
+  Total income                                                        15000       $61,000
+  Net income                                                          23600       $61,000
+  Taxable income                                                      26000       $61,000
+  Total payable                                                       43500    $16,529.31
+  Total credits                                                       48200    $13,669.31
+  Refund                                                              48400
+  Balance owing                                                       48500     $2,860.00
+
+  Result for 2025: balance owing of $2,860.00, payable to the Receiver General for
+  Canada. The payment due date for a 2025 balance owing is 2026-04-30. No payment was
+  sent with this return.
+
+FORMS INCLUDED IN THIS RETURN
+  T1 General, Income Tax and Benefit Return
+  Form T2125, Statement of Business or Professional Activities (Tremblay Electric)
+  Form ON428, Ontario Tax
+  Form T183, Information Return for Electronic Filing of an Individual's Return
+
+INFORMATION SLIPS ENTERED
+  None. No T4, T4A, T5, T3 or other information slip was entered on this return.
+
+ABOUT THIS PRINTOUT
+  This summary was printed from ClearLine Tax Professional for the taxpayer's records.
+  It shows the main amounts of the return as transmitted; the return itself was filed
+  electronically. Form T2125 is reproduced on pages 3 and 4. Keep this summary and your
+  supporting records for at least six years.
+
+                                                                              Page 1 of 4
+ClearLine Tax Professional 2025                                            Return summary
+Marc Tremblay                     SIN XXX XXX 518                           Tax year 2025
+=========================================================================================
+
+STEP 1 - IDENTIFICATION AND OTHER INFORMATION
+  First name                                           Marc
+  Last name                                            Tremblay
+  Social insurance number                              XXX XXX 518
+  Date of birth                                        1987-02-21
+  Mailing address                                      1203-77 Wharncliffe Road South
+                                                       London, ON N6J 2K2
+  Home address                                         Same as mailing address
+  Email address for online mail                        marc.tremblay@example.com
+  Language of correspondence                           English
+  Province of residence at the end of the year         Ontario
+  Province of permanent establishment of the business  Ontario
+  Entered or left Canada during the year               No
+  Marital status at the end of the year                Living common-law
+  Spouse or common-law partner                         Priya Raman
+  Spouse or common-law partner's SIN                   XXX XXX 274
+  Spouse or common-law partner self-employed           No
+
+  Canadian citizen                                                                    Yes
+  Elections Canada may receive name, address, date of birth and citizenship           Yes
+  Held specified foreign property above the reporting threshold in the year            No
+  Disposed of a principal residence in the year                                        No
+  Receives mail from the Canada Revenue Agency online                                 Yes
+
+STEP 2 - TOTAL INCOME                                                  Line        Amount
+  Business: Tremblay Electric, sole proprietorship, electrical contracting, started 2020
+    Gross business income                                             13499      $198,300
+    Net business income (Form T2125, line 9946)                       13500       $61,000
+  Total income                                                        15000       $61,000
+
+STEP 3 - NET INCOME
+  Net income                                                          23600       $61,000
+
+STEP 4 - TAXABLE INCOME
+  Taxable income                                                      26000       $61,000
+
+STEPS 5 TO 7 - TAX, CREDITS, REFUND OR BALANCE OWING
+  Total payable                                                       43500    $16,529.31
+  Total credits                                                       48200    $13,669.31
+  Line 43500 minus line 48200                                                   $2,860.00
+  Refund                                                              48400
+  Balance owing                                                       48500     $2,860.00
+
+                                                                              Page 2 of 4
+ClearLine Tax Professional 2025                                            Return summary
+Marc Tremblay                     SIN XXX XXX 518                           Tax year 2025
+=========================================================================================
+
+CERTIFICATION
+  I certify that the information on this return and in the documents attached to it is
+  accurate and complete, and that it reports all of my income from every source.
+
+  Signature of taxpayer      Marc Tremblay                       Date      2026-05-08
+
+ELECTRONIC FILING AUTHORIZATION (FORM T183)
+  The taxpayer reviewed the return prepared by the electronic filer, confirmed that the
+  information entered is correct and complete, and authorized Thamesview Tax &
+  Bookkeeping (EFILE number N7731) to transmit it to the Canada Revenue Agency. The
+  signed Form T183 is kept by the electronic filer and is available to the Canada
+  Revenue Agency on request.
+
+=========================================================================================
+STATEMENT OF BUSINESS OR PROFESSIONAL ACTIVITIES (FORM T2125), 2025
+Tremblay Electric
+
+PART 1 - IDENTIFICATION
+  Your name                                     Marc Tremblay
+  Business name                                 Tremblay Electric
+  Business address                              Unit 3, 512 Adelaide Street North
+  City, province, postal code                   London, ON N6B 3J5
+  Fiscal period                                 2025-01-01 to 2025-12-31
+  Main product or service                       Electrical installation, repair and
+                                                service, residential and commercial
+  Industry code                                 238210, electrical contractors and
+                                                other wiring installation contractors
+  Type of business                              Sole proprietorship
+  Year the business started                     2020
+  Last year of the business                     No
+  Business number                               734219086 RT0001
+  Partnership filer identification number       Not applicable
+  Tax shelter identification number             Not applicable
+  Person or firm preparing this form            Thamesview Tax & Bookkeeping
+                                                204-1140 Wellington Road
+                                                London, ON N6E 1M3
+
+PART 2 - INTERNET BUSINESS ACTIVITIES
+  Does the business earn income from webpages or websites?                             No
+
+PART 3 - BUSINESS INCOME                                               Line        Amount
+  Sales, commissions or fees, not including GST/HST collected                    $198,300
+  Adjusted gross sales                                                 8000      $198,300
+  Gross business income                                                8299      $198,300
+  Enter the amount of line 8299 on line 13499 of the return.
+
+  The business has a GST/HST account. Sales do not include GST/HST collected, and the
+  expenses in Part 5 do not include GST/HST paid that was claimed as an input tax credit.
+
+                                                                              Page 3 of 4
+ClearLine Tax Professional 2025                                                Form T2125
+Marc Tremblay                     SIN XXX XXX 518                           Tax year 2025
+=========================================================================================
+
+PART 5 - NET INCOME (LOSS) BEFORE ADJUSTMENTS                          Line        Amount
+  Expenses (business part only)
+  Advertising                                                          8521          $980
+  Meals and entertainment (allowable part only)                        8523          $360
+  Insurance                                                            8690        $4,890
+  Interest and bank charges                                            8710        $2,760
+  Business taxes, licences and memberships                             8760        $1,610
+  Office expenses                                                      8810        $3,640
+  Professional fees                                                    8860        $1,400
+  Repairs and maintenance                                              8960        $1,130
+  Delivery, freight and express                                        9275          $610
+  Motor vehicle expenses (not including capital cost allowance)        9281       $14,920
+  Other expenses                                                       9270      $105,000
+      Electrical materials and job supplies        $66,840
+      Subcontract labour                           $27,450
+      Small tools and test equipment                $8,630
+      Electrical inspection notification fees       $2,080
+  Total business expenses                                              9368      $137,300
+
+  Gross business income (line 8299)                                              $198,300
+  Minus: total business expenses (line 9368)                                     $137,300
+  Net income (loss) before adjustments                                 9369       $61,000
+
+PART 6 - YOUR NET INCOME (LOSS)
+  Your share of line 9369 (sole proprietor)                                       $61,000
+  Your net income (loss)                                               9946       $61,000
+  Enter the amount of line 9946 on line 13500 of the return.
+
+PART 7 - DETAILS OF OTHER PARTNERS
+  Not applicable: the business is a sole proprietorship.
+
+PREPARER'S NOTES ON THE EXPENSES
+  Insurance: commercial general liability coverage and coverage of tools and equipment.
+  Business taxes, licences and memberships: renewal of the electrical contractor
+  licence and trade association membership.
+  Office expenses: mobile telephone and data plan, internet service, accounting
+  software, office supplies and postage.
+  Professional fees: bookkeeping and preparation of the prior year's return.
+  Motor vehicle expenses: business part of the fuel, insurance, licence plate renewal,
+  maintenance and repairs of the work truck, from the taxpayer's mileage log.
+  Other expenses: wire, cable, conduit, panels, breakers, devices and fixtures bought
+  for client jobs; licensed electricians and helpers engaged by the job, who invoice
+  the business (the business has no employees and no payroll account); hand tools,
+  cordless tools and test meters expensed when bought; notification fees for the
+  inspection of electrical work.
+
+                                                                              Page 4 of 4

@@ -1,0 +1,96 @@
+KAPPA LENDING INC.                       AUTHORIZATION AND DIRECTION TO TRANSFER A MORTGAGE
+Residential Mortgage Lending                                                Form KL-TRF-2
+1800 Harbourline Drive, Suite 1100, Toronto, ON M5J 3B4
+1-800-555-0142   www.kappalending.example
+==========================================================================================
+
+KAPPA LENDING INC., AUTHORIZATION AND DIRECTION TO TRANSFER A MORTGAGE
+
+  Kappa Lending file         KL-26-9460
+  Mortgage specialist        Owen Lindqvist, 1-800-555-0142 ext. 4462
+
+THE MORTGAGE
+  To                         Bayridge Trust Company, Residential Mortgage Servicing
+  Mortgage number            Ending 3071
+  Security                   A first charge on 38 Ravensview Crescent, Kingston, ON K7M 6P4
+  Legal description          Lot 23, Plan 1958, City of Kingston
+  Property identifier (PIN)  36081-0412 (LT), Land Registry Office No. 13 (Frontenac)
+  Charge registered          2022-01-28, in favour of Bayridge Trust Company
+
+THE BORROWERS
+  From                       The borrowers, Leonard Duquette and Margaret Duquette
+  Address                    38 Ravensview Crescent, Kingston, ON K7M 6P4
+
+THE NEW LENDER AND ITS LAWYER
+  New lender                 Kappa Lending Inc., at the address above
+  Lawyer                     Hollis Brandt LLP, Barristers and Solicitors
+                             Attention: Nadia Hollis
+                             410 Limestone Row, Suite 200, Kingston, ON K7L 5H6
+                             613-555-0273    nhollis@hollisbrandt.example
+
+------------------------------------------------------------------------------------------
+1. DIRECTION TO BAYRIDGE TRUST COMPANY
+   The borrowers authorize and direct Bayridge Trust Company:
+   (a) to give Kappa Lending Inc. and its lawyer, Hollis Brandt LLP, a payout statement
+       for the mortgage, showing everything needed to pay it out in full;
+   (b) to accept from them its payout on the term end date; and
+   (c) once paid, to discharge its charge, either by registering the discharge itself or
+       by giving it to Hollis Brandt LLP in registrable form, without delay.
+
+2. INFORMATION ABOUT THE MORTGAGE
+   The borrowers authorize Kappa Lending Inc. to obtain from Bayridge Trust Company the
+   information it needs about the mortgage, including its balance, interest rate,
+   payment, term and payment record, and direct Bayridge Trust Company to give that
+   information to Kappa Lending Inc. and to Hollis Brandt LLP. They also authorize Kappa
+   Lending Inc. to replace the mortgage with a Kappa Lending mortgage, registered as a
+   first charge on the property.
+
+
+Kappa Lending Inc. - Form KL-TRF-2 - Authorization and direction to transfer  Page 1 of 2
+KAPPA LENDING INC.   File KL-26-9460   Borrowers: Leonard and Margaret Duquette
+------------------------------------------------------------------------------------------
+
+3. CONSENT TO SHARE INFORMATION
+   The borrowers consent to Bayridge Trust Company, Kappa Lending Inc. and Hollis Brandt
+   LLP exchanging the borrowers' personal and account information that the transfer
+   requires, by mail, telephone or secure electronic means. This consent covers only
+   information about the mortgage and its transfer.
+
+4. PRIVACY
+   Each of them will collect, use and disclose the borrowers' personal information under
+   this authorization only to carry out the transfer, and will protect it as its privacy
+   policy and the law require. Kappa Lending Inc.'s privacy policy is posted at
+   www.kappalending.example/privacy and is available from its Privacy Officer at the
+   address on page 1.
+
+5. THE LAWYER
+   Hollis Brandt LLP acts for Kappa Lending Inc. on the transfer. It may ask for and
+   receive the payout statement, send the payout to Bayridge Trust Company on behalf of
+   Kappa Lending Inc., and receive and register the discharge. The borrowers may obtain
+   their own legal advice before signing.
+
+6. ACKNOWLEDGMENTS
+   The borrowers acknowledge that:
+   (a) the mortgage stays in force until Bayridge Trust Company receives its payout, and
+       they will keep making its payments as they fall due;
+   (b) this authorization does not commit Kappa Lending Inc. to lend; a Kappa Lending
+       mortgage is made only on the terms of a written commitment, once its conditions
+       are met;
+   (c) they may withdraw this authorization by written notice to Kappa Lending Inc. and
+       Bayridge Trust Company before the payout; otherwise it stays in force until the
+       discharge is registered; and
+   (d) a copy, scan or electronic image of this authorization, once signed, is as valid
+       as the original, and separate signed copies together form one authorization.
+
+7. SIGNATURES
+   By signing below, the borrowers confirm that they have read this authorization and
+   direction and agree to it.
+
+Borrower: Leonard Duquette
+Signature: Leonard Duquette   Date: 2026-11-27
+
+Borrower: Margaret Duquette
+Signature: Margaret Duquette   Date: 2026-11-29
+
+
+Kappa Lending Inc. - Form KL-TRF-2 - Authorization and direction to transfer  Page 2 of 2

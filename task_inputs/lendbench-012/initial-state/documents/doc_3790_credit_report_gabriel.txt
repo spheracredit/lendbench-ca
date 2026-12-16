@@ -1,0 +1,201 @@
+NORTHSTAR CREDIT BUREAU                                            CONSUMER CREDIT REPORT
+Northstar Credit Bureau Inc.
+40 Tannery Wharf Road, Suite 1100, Toronto, ON M5A 0R9
+Subscriber services 1-800-555-0188                        www.northstarcredit.example
+========================================================================================
+
+CREDIT BUREAU REPORT, pulled by Kappa Lending on 2026-12-02 with the applicant's consent
+
+REQUEST
+  Report number          NCB-261202-37901
+  Date pulled            2026-12-02                    Time pulled       10:19 ET
+  Request type           Individual inquiry, one subject, full file with score
+  Score model            Northstar Risk Score 4, scores run from 300 to 900
+
+SUBSCRIBER
+  Subscriber name        Kappa Lending Inc.                Subscriber no.  905FM00379
+  Operator               KL-UW07, residential credit
+  Purpose of inquiry     Mortgage, joint application
+  Consent                The subscriber has told Northstar that the subject agreed to
+                         this inquiry before it was made.
+
+SUBJECT AS ENTERED BY THE SUBSCRIBER
+  Name                   LEFEBVRE, GABRIEL                 Date of birth   1988-10-03
+  Address                APARTMENT 612, 1320 SIMCOE STREET NORTH, OSHAWA, ON L1G 4X4
+  Telephone              905-555-0187                      SIN             XXX XXX 531
+
+FILE MATCH
+  One file matched on the name, date of birth, address and SIN entered. No other file
+  that might belong to the subject was found.
+
+Amounts are in Canadian dollars and dates are year-month-day. Part 4 explains the codes.
+
+PART 1 - IDENTIFICATION, ALERTS AND SCORE
+----------------------------------------------------------------------------------------
+IDENTIFICATION
+  Name on file           LEFEBVRE, GABRIEL
+  Other names            None reported
+  Date of birth          1988-10-03
+  SIN                    XXX XXX 531
+  File opened            2007-09-04                    Last activity     2026-12-02
+  Telephone              905-555-0187, cellular
+
+
+Confidential. For the use of the named subscriber only.                      Page 1 of 4
+NORTHSTAR CREDIT BUREAU   Report NCB-261202-37901   LEFEBVRE, GABRIEL   Pulled 2026-12-02
+----------------------------------------------------------------------------------------
+  Current address        APARTMENT 612, 1320 SIMCOE STREET NORTH, OSHAWA, ON L1G 4X4
+                         Resident since 2020, first reported 2020-08-10
+  Previous address       APARTMENT 205, 155 KING STREET EAST, OSHAWA, ON L1H 1C2
+                         First reported 2012-06-18, last reported 2020-07-13
+  Earlier address        48 WOLFE STREET, PETERBOROUGH, ON K9J 2L4
+                         First reported 2007-09-04, last reported 2012-05-28
+  Employment             HARMONY ROAD DISTRIBUTION INC., OSHAWA, ON
+                         Logistics coordinator, since 2017
+                         Stated on a credit application
+  Previous employment    None reported
+
+ALERTS
+  Fraud alert, identity alert, security freeze     None on file
+  Address and SIN entered                          Agree with the file
+
+SCORE
+  Northstar Risk Score 4                    712                     Range 300 to 900
+
+  Reason codes, the items on the file that lowered the score the most, in order:
+    N21   Balance owing on revolving accounts, compared with their limits
+    N18   Amount still owing on installment accounts
+    N40   No mortgage account reported on the file
+    N26   Few trades on the file
+
+  The score sums up the file on the day it was pulled: the higher it is, the less likely
+  the subject is to fall seriously behind on a payment in the next two years. It is not
+  a credit decision and leaves out income, savings and anything else not on the file.
+
+PART 2 - SUMMARY, PUBLIC RECORDS, COLLECTIONS AND TRADES
+----------------------------------------------------------------------------------------
+SUMMARY OF THE FILE
+  Trades on file              2            Public records                0
+  Open trades                 2            Collections                   0
+  Closed trades               0            Inquiries, last 24 months     1
+  Revolving trades            1            Inquiries, last 90 days       1
+  Installment trades          1            Trades now past due           0
+  Mortgage trades             0            Trades past due, 36 months    0
+  Oldest trade opened         2007-09-04   Newest trade opened           2024-04-18
+  Late payments, ever         None reported on any trade
+
+PUBLIC RECORDS
+  None on file. No bankruptcy, proposal to creditors, judgment, garnishment, lien or
+  other court record is reported for this subject.
+
+COLLECTIONS
+  None on file. No account placed with a collection agency is reported for this subject.
+
+
+Confidential. For the use of the named subscriber only.                      Page 2 of 4
+NORTHSTAR CREDIT BUREAU   Report NCB-261202-37901   LEFEBVRE, GABRIEL   Pulled 2026-12-02
+----------------------------------------------------------------------------------------
+TRADES                                                                2 trades on file
+
+TRADE 1  OSHAWA AUTO FINANCE                     Subscriber 905FA00463         Rating I1
+  Account type          Installment, car loan            Association        I, individual
+  Account number        XXXXXX8150                       Kind of business   FA, finance
+  Date opened           2024-04-18                       Date last reported 2026-11-27
+  Date of last payment  2026-11-18                       Past due           $0
+  High credit           $22,400, the original amount lent
+  Balance               $14,850
+  Terms                 Payment $412 a month
+  Collateral            The vehicle financed
+  Status                Open, paid as agreed
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+  Payment history, one rating for each month
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2026    1    1    1    1    1    1    1    1    1    1    1    .
+      2025    1    1    1    1    1    1    1    1    1    1    1    1
+      2024    .    .    .    0    1    1    1    1    1    1    1    1
+      2023    .    .    .    .    .    .    .    .    .    .    .    .
+
+TRADE 2  RIDGELINE BANK                          Subscriber 905BB01226         Rating R1
+  Account type          Revolving, line of credit        Association        I, individual
+  Account number        XXXXXXX3307                      Kind of business   BB, bank
+  Date opened           2007-09-04                       Date last reported 2026-11-26
+  Date of last payment  2026-11-20                       Past due           $0
+  Credit limit          $10,000                          Balance            $6,500
+  Terms                 Payment $150 a month
+  Collateral            None, unsecured
+  Status                Open, paid as agreed
+  Remarks               Student line of credit
+  Times past due in the 36 months shown:   30 days 0     60 days 0     90 days or more 0
+  Payment history, one rating for each month
+      Year   Jan  Feb  Mar  Apr  May  Jun  Jul  Aug  Sep  Oct  Nov  Dec
+      2026    1    1    1    1    1    1    1    1    1    1    1    .
+      2025    1    1    1    1    1    1    1    1    1    1    1    1
+      2024    1    1    1    1    1    1    1    1    1    1    1    1
+      2023    .    .    .    .    .    .    .    .    .    .    .    1
+
+TRADES AT A GLANCE
+  No.  Creditor             Type                 Opened       Limit     Balance   Rating
+  1    OSHAWA AUTO FINANCE  I, car loan          2024-04-18   n/a       $14,850   I1
+  2    RIDGELINE BANK       R, student line of   2007-09-04   $10,000   $6,500    R1
+                            credit
+  Both trades are reported open and paid as agreed. The subject has no other trade on
+  file. n/a: not applicable.
+
+
+Confidential. For the use of the named subscriber only.                      Page 3 of 4
+NORTHSTAR CREDIT BUREAU   Report NCB-261202-37901   LEFEBVRE, GABRIEL   Pulled 2026-12-02
+----------------------------------------------------------------------------------------
+PART 3 - INQUIRIES, CONSUMER STATEMENT AND MESSAGES
+----------------------------------------------------------------------------------------
+INQUIRIES                                          Shown to subscribers for 24 months
+  Date          Subscriber                                Purpose
+  2026-12-02    KAPPA LENDING INC.                        Mortgage
+
+CONSUMER STATEMENT     None on file
+MESSAGES               None. No dispute is open and no item is being looked into.
+
+PART 4 - CODES AND NOTICES
+----------------------------------------------------------------------------------------
+RATINGS
+A rating joins a letter, for the kind of credit, to a number, for how the creditor saw
+the account being paid when it last reported. The payment history grids use the numbers.
+    R    Revolving: can be drawn on again up to a limit; payment moves with the balance
+    I    Installment: an amount lent once and repaid in set payments over a set period
+    O    Open: the whole balance is owed each month
+    M    Mortgage
+    0    Not rated yet: too new, or approved and not yet used
+    1    Paid as agreed, within 30 days of the due date
+    2    30 to 59 days late          3    60 to 89 days late
+    4    90 to 119 days late         5    120 days late or more
+    7    Being repaid under an arrangement with creditors
+    8    Goods taken back by the creditor
+    9    Written off, placed for collection, or the subject cannot be found
+    .    Not open that month, or nothing reported
+
+ASSOCIATION     I individual; J joint, each owing all of it; A authorized user, who does
+                not owe the account; S co-signer or guarantor
+KIND OF BUSINESS
+                BB bank; CU credit union; FA automobile finance; FF sales finance
+                company; FM mortgage lender; RD retail store; YC collection agency
+
+READING A TRADE
+  Balance, past due, status and rating stand as of the date last reported and may have
+  changed since. High credit is the amount first lent on an installment trade. A grid
+  covers the 36 months ending with the month last reported, newest year first. A trade
+  stays on the file for six years after its last activity.
+
+USE OF THIS REPORT
+  Northstar releases this report only to the subscriber named on page 1, for the
+  purpose it declared. The subscriber keeps it secure, passes it to no one else and
+  destroys it when done. Northstar does not check each item with the creditor that
+  reported it. The subject may obtain a free copy of their file, dispute an item and
+  add a short statement. A subscriber that declines credit because of this report must
+  tell the subject and, when asked, give Northstar's name and address.
+
+NORTHSTAR CONSUMER RELATIONS
+  PO Box 2290, Station A, Toronto, ON M5W 1H1   1-800-555-0190
+  www.northstarcredit.example/consumers
+
+                                     END OF REPORT
+
+Confidential. For the use of the named subscriber only.                      Page 4 of 4

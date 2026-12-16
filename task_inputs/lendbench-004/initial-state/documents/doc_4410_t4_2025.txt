@@ -1,0 +1,93 @@
+Carleton Freightways Ltd. - 2025 T4 slip - Isabelle Fortin       Employee's copy
+--------------------------------------------------------------------------------
+Canada Revenue Agency     Agence du revenu du Canada                          T4
+                                                              Year / Année  2025
+                   T4 STATEMENT OF REMUNERATION PAID, 2025
+                      ÉTAT DE LA RÉMUNÉRATION PAYÉE
+                                                      Protected B when completed
+                                                      Protégé B une fois rempli
+
+Employer's name and address - Nom et adresse de l'employeur
+   CARLETON FREIGHTWAYS LTD.
+   2245 ASHCOMBE ROAD
+   OTTAWA ON  K1B 3W9
+
+Box  Description                                                          Amount
+54   Employer's account number / No de compte de l'employeur   81427 5096 RP0001
+10   Province of employment / Province d'emploi                               ON
+12   Social insurance number / No d'assurance sociale                XXX XXX 731
+28   Exempt / Exemption       CPP/QPP  [ ]      EI  [ ]      PPIP  [ ]
+29   Employment code / Code d'emploi
+14   Employment income / Revenus d'emploi                            $112,500.00
+16   Employee's CPP contributions / Cotisations au RPC                 $4,034.10
+16A  Employee's second CPP contributions /
+     Deuxièmes cotisations au RPC                                        $396.00
+17   Employee's QPP contributions / Cotisations au RRQ
+17A  Employee's second QPP contributions / Deuxièmes cotisations au RRQ
+18   Employee's EI premiums / Cotisations à l'AE                       $1,077.48
+20   RPP contributions / Cotisations à un RPA
+22   Income tax deducted / Impôt sur le revenu retenu                 $25,104.62
+24   EI insurable earnings / Gains assurables d'AE                    $65,700.00
+26   CPP/QPP pensionable earnings /
+     Gains ouvrant droit à pension - RPC/RRQ                          $81,200.00
+44   Union dues / Cotisations syndicales
+45   Employer-offered dental benefits /
+     Prestations dentaires offertes par l'employeur                            2
+46   Charitable donations / Dons de bienfaisance
+50   RPP or DPSP registration number / No d'agrément RPA ou RPDB
+52   Pension adjustment / Facteur d'équivalence
+55   Employee's PPIP premiums / Cotisations au RPAP
+56   PPIP insurable earnings / Gains assurables du RPAP
+
+Employee's name and address - Nom et adresse de l'employé
+   Last name / Nom de famille       First name / Prénom        Initial
+   FORTIN                           ISABELLE
+   2104-160 GEORGE STREET
+   OTTAWA ON  K1N 9M2
+
+Other information / Autres renseignements
+   Box / Case    Amount / Montant        Box / Case    Amount / Montant
+   -             -                       -             -
+
+T4 (25)                                      Employer: Carleton Freightways Ltd.
+                                                                     Page 1 of 2
+Carleton Freightways Ltd. - 2025 T4 slip - Isabelle Fortin       Employee's copy
+--------------------------------------------------------------------------------
+
+NOTES FOR THE EMPLOYEE
+
+Why you are receiving this slip
+Carleton Freightways Ltd. prepares a T4 slip for every person to whom it paid
+employment income during the year. This slip shows your gross employment income
+for 2025 and the amounts we withheld from your pay and remitted to the Receiver
+General for Canada for you. The same slip has been filed with the Canada Revenue
+Agency (CRA) under the payroll account in box 54.
+
+How to use the amounts on your return
+  Box 14   Gross employment income before deductions. Report it on line 10100.
+  Box 16   Base and first additional CPP contributions withheld. Tax software
+           or the CRA worksheet splits them between lines 30800 and 22215.
+  Box 16A  Second additional CPP contributions withheld. Deduct them in full on
+           line 22215.
+  Box 18   EI premiums withheld. Claim them on line 31200.
+  Box 22   Income tax withheld. Enter it on line 43700.
+  Box 24   Pay on which EI premiums were calculated. Do not enter it.
+  Box 26   Pay on which CPP contributions were calculated. Do not enter it.
+  Box 45   Dental coverage available to you through our group plan (code 2,
+           employee only). You may need it to apply to the Canadian Dental
+           Care Plan.
+  Empty boxes do not apply to you.
+
+If an amount looks wrong
+Do not alter this slip. Contact Payroll Services at 613-555-0251 or
+payroll@carletonfreightways.example. If a correction is needed, we file an
+amended slip with the CRA and send you a copy marked AMENDED. The slip is also in
+the Employee Self-Service portal and, once processed, in your CRA My Account.
+
+Keeping your slip safe
+Keep this slip with your tax records for six years. Only the last three digits of
+your social insurance number appear on this copy. Share it only with people who
+need it, such as your tax preparer or a lender you choose to give it to.
+
+Carleton Freightways Ltd. | Payroll Services | 2245 Ashcombe Road, Ottawa, ON
+                                                                     Page 2 of 2
